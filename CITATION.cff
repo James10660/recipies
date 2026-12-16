@@ -1,0 +1,8 @@
+message: "If you use this software, cite me! Or else :("
+
+  Authors:
+  - family name: "Stewart"
+  - given name: "James"
+  title: "Greatest invention ever"
+  version: "v1.0"
+  doi: "10.5072/zenodo.663699"
